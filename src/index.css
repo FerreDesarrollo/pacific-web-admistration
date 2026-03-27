@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.m-carga {
+    @apply mt-12 w-12 h-12 border-4 border-t-4 border-gray-200 border-t-appBase-950 rounded-full animate-spin justify-center items-center justify-self-center flex
+}
+/* Estilos para el paginador */
+.p-paginator {
+    .p-paginator-pages .p-paginator-page {
+        @apply mr-1 rounded-lg
+    }
+    /*
+    .p-paginator-pages .p-link{
+        @apply  border-none bg-white
+    }
+    .p-paginator-pages .p-highlight{
+        @apply  border-none bg-appBase-900
+    }*/
+    
+}
+
+.p-paginator {
+    @apply flex justify-center items-center space-x-2 bg-transparent rounded-lg;
+}
+
+.p-paginator .p-link {
+    @apply rounded-md border text-gray-700 hover:bg-gray-200 transition-all;
+}
+
+.p-paginator .p-highlight {
+    @apply bg-appBase-500 text-white border-appBase-500 hover:bg-appBase-600;
+}
+
+
+.p-dropdown-label{
+    @apply text-base font-poppins
+}
+.p-autocomplete {
+    @apply w-full 
+}
+.p-autocomplete-input{
+    @apply border w-full p-3 text-base items-center justify-center
+}
+
+.p-dropdown.p-component.p-inputwrapper{
+    @apply border items-center
+}
+
+.p-chips-input-token{
+    @apply text-base items-start
+}
+
+.swal2-container {
+    z-index: 99999 !important; /* Asegura que SweetAlert esté por encima de todo */
+}
+
+.modalLoading {
+    z-index: 99999 !important; 
+}
+
+.p-panel{
+    @apply border rounded-2xl font-poppins text-xl px-2 py-4 
+}
+.p-panel-header{ 
+    @apply bg-transparent  text-black text-xl
+}
+.p-panel-content{
+    @apply bg-transparent 
+}
+
+.p-accordion{
+    @apply  text-xl font-poppins
+}
+.p-accordion-content{
+    @apply ml-10 mt-5 mb-5
+}
+.p-accordion-header{
+    @apply font-medium
+}
+.p-accordion-header-link{
+    @apply bg-gradient-to-r from-white to-gray-50
+}
+
+.p-image-preview-indicator{
+    @apply text-5xl text-white z-[99999]
+}
+.p-image-toolbar{
+    @apply text-white text-5xl
+}
+.p-fileupload-buttonbar	{
+    @apply text-base rounded-2xl mt-3
+}
+
+
+.ql-toolbar{
+    @apply text-slate-900 rounded-lg rounded-b-none 
+}
+.ql-container{
+    @apply rounded-lg rounded-t-none min-h-[475px] 
+}
+
+.p-inputtextarea{
+    @apply min-h-[165px] 
+}
+
+.p-chips-multiple-container{
+    @apply w-full h-auto border p-3 text-sm
+}
+.p-checkbox-box{
+    @apply border
+}
+.p-password-input{
+    @apply h-14 border w-[100%] p-3
+}
+.p-icon-field.p-icon-field-right{
+    @apply w-full
+}
+
+.p{
+    @apply font-poppins
+}
+
+.p-button{
+  @apply h-12 rounded-xl font-poppins border bg-appBase-800 border-none text-white
+}
+.p-button-secondary{
+  @apply bg-slate-800 border-none font-poppins
+}
+.p-button-warning{
+  @apply bg-yellow-600 
+}
+
+.p-button-contrast{
+  @apply bg-gray-500 border-none font-poppins;
+}
+
+.p-button-contrast:focus{
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 4px #d2d2d2, 0 1px 2px 0 rgba(0, 0, 0, 0); 
+}
+.swal2-confirm{
+    @apply bg-appBase-700 
+}
+
+.swal2-modal{
+    @apply font-poppins text-base
+}
+
+.p-calendar.p-component.p-inputwrapper.p-calendar-w-btn.p-calendar-w-btn-right.p-inputwrapper-filled{
+    @apply w-full border rounded-lg h-[50px] items-center justify-center px-3
+}
